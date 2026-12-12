@@ -67,7 +67,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") != Some(\"beforedark-llamaelusive\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") == Some(\"beforedark-llamaelusive\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -88,7 +88,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") != Some(\"beforedark-pariselusive\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") == Some(\"beforedark-pariselusive\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -109,7 +109,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") != Some(\"beforedark-allblack\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") == Some(\"beforedark-allblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -130,7 +130,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") != Some(\"beforedark-sgailelusive\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"beforedark-install\") == Some(\"beforedark-sgailelusive\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -197,7 +197,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") != Some(\"afterdark-llamaelusive\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") == Some(\"afterdark-llamaelusive\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -218,7 +218,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") != Some(\"afterdark-pariselusive\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") == Some(\"afterdark-pariselusive\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -239,7 +239,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") != Some(\"afterdark-allblack\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") == Some(\"afterdark-allblack\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
@@ -260,7 +260,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") != Some(\"afterdark-sgailelusive\")",
+								"condition": "mod_option(\"Jojje.AfterDark@1.4.1\", \"afterdark-install\") == Some(\"afterdark-sgailelusive\")",
 								"explanation": {
 									"english": "This suit replacement is already selected in another option."
 								}
