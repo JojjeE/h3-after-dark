@@ -4,8 +4,8 @@
 	"name": "After Dark",
 	"description": "How you might look when coming home after a night at the casino, and you just need a drink before bed. Shaken, not stirred.",
 	"authors": ["Jojje"],
-	"version": "2.0.0",
-	"frameworkVersion": "3.0.2",
+	"version": "2.0.1",
+	"frameworkVersion": "3.0.7",
 	"url": "https://github.com/JojjeE/h3-after-dark",
 	"conditions": {
 		"supportedGames": ["h3"]
